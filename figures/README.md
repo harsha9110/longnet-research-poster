@@ -1,0 +1,1 @@
+Optional figure assets: fig2.png, fig5.png, fig6.png, corresponding to Figures 2, 5 and 6 of https://arxiv.org/abs/2307.02486. Obtain from the original paper and retain attribution. The generator works without these assets and displays source captions instead. No original figures are bundled here.
